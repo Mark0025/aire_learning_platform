@@ -3,7 +3,6 @@
 
 
 ## What it is
-- AI-written blog posts automatically published to the AIre Investor site — keeps the content calendar full without manual writing. [homelab-status /api/status: Free Blog (AIre Investor)]
 
 ## Where it runs
 - Host: Hetzner. Compose folder `/home/mark/aire_learning_platform/AIRE_LEARNING_PLATFORM/study-game` [docker label]
